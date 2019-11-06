@@ -9,7 +9,6 @@
 * [Acquire Account Info](acquire_account_info)
 * [Acquire Subaccount List](acquire_subaccount_list)
 * [Acquire Observer List](acquire_observer_list)
-* [Acquire Miner Group List](acquire_miner_group_list)
 
 **Hahrate API**
 * [Acquire Account Hashrate](acquire_account_hashrate)
