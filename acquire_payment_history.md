@@ -1,10 +1,10 @@
-# Acquire Payment Hisotry
+# Acquire Payment History
 
 - Description: Acquire payment history
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/payment/history](https://pool.viabtc.com/res/openapi/v1/payment/history)
+- Request Path: [/res/openapi/v1/wallet/payment/history](https://pool.viabtc.com/res/openapi/v1/wallet/payment/history)
 
 - Signature Required: No
 
