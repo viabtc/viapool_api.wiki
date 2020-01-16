@@ -4,7 +4,7 @@
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/hashrate/worker](https://viabtc.com/res/openapi/v1/hashrate/worker)
+- Request Path: [/res/openapi/v1/hashrate/worker](https://www.viabtc.com/res/openapi/v1/hashrate/worker)
 
 - Signature Required: No
 

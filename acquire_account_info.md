@@ -4,7 +4,7 @@
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/account](https://viabtc.com/res/openapi/v1/account)
+- Request Path: [/res/openapi/v1/account](https://www.viabtc.com/res/openapi/v1/account)
 
 - Signature Required: No
 
@@ -19,7 +19,7 @@
       "parent_user_id": null,
       "create_time": 1530012667,
       "account": "test",            # account name
-      "email": "test@viabtc.com",
+      "email": "test@www.viabtc.com",
       "country_code": "86",
       "mobile": "17816354561",
       "country": "China"

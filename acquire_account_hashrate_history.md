@@ -4,7 +4,7 @@
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/hashrate/history](https://viabtc.com/res/openapi/v1/hashrate/history)
+- Request Path: [/res/openapi/v1/hashrate/history](https://www.viabtc.com/res/openapi/v1/hashrate/history)
 
 - Signature Required: No
 

@@ -4,7 +4,7 @@
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/profit/history](https://viabtc.com/res/openapi/v1/profit/history)
+- Request Path: [/res/openapi/v1/profit/history](https://www.viabtc.com/res/openapi/v1/profit/history)
 
 - Signature Required: No
 

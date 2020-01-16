@@ -7,4 +7,4 @@
 - **12001**: Invalid API key.
 - **12002**: Signature error.
 - **12003**: Invalid tonce. Make sure your operating system time is correct.
-- **12004**: IP not allowed. You should set ip whitelist on the [mining setting](https://viabtc.com/setting/mining) page.
+- **12004**: IP not allowed. You should set ip whitelist on the [mining setting](https://www.viabtc.com/setting/mining) page.
