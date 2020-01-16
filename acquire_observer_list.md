@@ -4,7 +4,7 @@
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/account/observer](https://pool.viabtc.com/res/openapi/v1/account/observer)
+- Request Path: [/res/openapi/v1/account/observer](https://viabtc.com/res/openapi/v1/account/observer)
 
 - Signature Required: No
 

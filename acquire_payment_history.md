@@ -4,7 +4,7 @@
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/wallet/payment/history](https://pool.viabtc.com/res/openapi/v1/wallet/payment/history)
+- Request Path: [/res/openapi/v1/wallet/payment/history](https://viabtc.com/res/openapi/v1/wallet/payment/history)
 
 - Signature Required: No
 

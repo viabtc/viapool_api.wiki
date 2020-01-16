@@ -4,7 +4,7 @@
 
 - Request Method: GET
 
-- Request Path: [/res/openapi/v1/account](https://pool.viabtc.com/res/openapi/v1/account)
+- Request Path: [/res/openapi/v1/account](https://viabtc.com/res/openapi/v1/account)
 
 - Signature Required: No
 

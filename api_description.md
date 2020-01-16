@@ -1,6 +1,6 @@
 # API Description
 
-- API Endpoint: https://pool.viabtc.com
+- API Endpoint: https://viabtc.com
 
 - API return the following json object, success when `code=0`. `message` is error description and `data` is a json object or array.
 ```
