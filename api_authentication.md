@@ -11,7 +11,7 @@
 
 - API need authentication. Just send request with the header `X-API-KEY: <your_api_key>`:
 ```
-curl 'https://www.viabtc.com/res/openapi/v1/hashrate?coin=BTC' \
+curl 'https://www.viabtc.net/res/openapi/v1/hashrate?coin=BTC' \
 -H 'X-API-KEY: 16289e05354c3c3814b8f3045950395f'
 ```
 - Some API need a signature. Following the setps to sign a request:
@@ -55,7 +55,7 @@ echo -n '{"coin": "BTC", "amount": "1.0", tonce: 1513746038205}' \
 3. Send the request with `X-API-KEY: <your_api_key>` and `X-SIGNATURE: <signature>` header. The `query string` or `request body` of the request should be from the previous step.
 
 ```
-curl 'https://www.viabtc.com/res/openapi/v1/hashrate?coin=BTC&amount=1.0&tonce=1513746038205' \
+curl 'https://www.viabtc.net/res/openapi/v1/hashrate?coin=BTC&amount=1.0&tonce=1513746038205' \
 -H 'X-API-KEY: 16289e05354c3c3814b8f3045950395f' \
 -H 'X-SIGNATURE: 4a1c9e4c73629b62fd999cbbcd2bc8b87a07f1791ae61ba576427f820dd3bc59'
 ```
@@ -63,7 +63,7 @@ curl 'https://www.viabtc.com/res/openapi/v1/hashrate?coin=BTC&amount=1.0&tonce=1
 or
 
 ```
-curl 'https://www.viabtc.com/res/openapi/v1/hashrate' \
+curl 'https://www.viabtc.net/res/openapi/v1/hashrate' \
 -H 'Content-Type: application/json' \
 -H 'X-API-KEY: 16289e05354c3c3814b8f3045950395f' \
 -H 'X-SIGNATURE: 2dd2cc09cb5b11c7f24d457b1c01e46f2f2b17f06a62bf29eda35b5fb45ce354' \
