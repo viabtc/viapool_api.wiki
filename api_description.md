@@ -1,6 +1,6 @@
 # API Description
 
-- API Endpoint: https://www.viabtc.com
+- API Endpoint: https://www.viabtc.net
 
 - API return the following json object, success when `code=0`. `message` is error description and `data` is a json object or array.
 ```
