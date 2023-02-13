@@ -1,4 +1,4 @@
-# Acquire Miner Hahrate Info
+# Acquire Miner Hashrate Info
 
 - Description: Acquire a miner's realtime hashrate
 
