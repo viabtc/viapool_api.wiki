@@ -12,7 +12,7 @@
 
 | name | type | required | description |
 | -----|----|----|----|
-| coin | string | yes | coin type |
+| coin | string | yes | coin type（'NMC', 'DOGE', 'SYS', 'ELA'） |
 | start_date | string | no | start date |
 | end_date | string | no | end date |
 | page | int | no |page |
