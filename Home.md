@@ -22,5 +22,6 @@
 
 **Wallet API**
 * [Acquire Profit Summary](acquire_profit_summary)
+* [Acquire Reward History](acquire_reward_history)
 * [Acquire Profit History](acquire_profit_history)
 * [Acquire Payment History](acquire_payment_history)
