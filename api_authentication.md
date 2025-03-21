@@ -1,8 +1,8 @@
 # API Authentication
 
-- You must set ip whitelist on the [mining setting](https://www.viabtc.com/setting/mining) page before calling API. Subaccounts will inherit ip whitelist setting from the primary account when its ip whitelist is empty.
+- You must set ip whitelist on the [setting](https://www.viabtc.com/setting/api) page before calling API. Subaccounts will inherit ip whitelist setting from the primary account when its ip whitelist is empty.
 
-- Each account or subaccount has a pair of `api key` and `secret key`, which can be found on the [mining setting](https://www.viabtc.net/setting/mining) page. Such as(sample api key, not work):
+- Each account or subaccount has a pair of `api key` and `secret key`, which can be found on the [setting](https://www.viabtc.com/setting/api) page. Such as(sample api key, not work):
 
 | key | value |
 | --- | --- |
